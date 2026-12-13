@@ -592,3 +592,12 @@ Copyright © 2025 Safeway Guardian Project. All rights reserved.
 Saitama, Japan | December 9, 2025
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. SG CORE LLM: SOUL GUIDANCE CORE LANGUAGE MODEL`
+2. `2. TECHNICAL IMPLEMENTATION`
+3. `3. COMPREHENSIVE WHITEPAPER`
+4. `4. ARTICLE`
